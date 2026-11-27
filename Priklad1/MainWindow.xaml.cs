@@ -82,7 +82,7 @@ namespace Priklad1
 
             foreach (Vozidlo vozidlo in seznamVozidel)
             {
-                if (vozidlo.Cena > 100)
+                if (vozidlo.VypocetTrzby() > 100)
                 {
                     pocet++;
                 }

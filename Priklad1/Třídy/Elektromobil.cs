@@ -6,14 +6,18 @@ namespace Priklad1.Třídy
 {
     public class Elektromobil : Vozidlo
     {
-        public Elektromobil(int hodiny) : base("Elektromobil", hodiny, 20)
+        public Elektromobil(int hodiny) : base("Elektromobil", hodiny)
         {
 
         }
 
         public override decimal VypocetTrzby()
         {
-            return Cena * (Hodiny - 1);
+            if(Hodiny <= 1)
+            {
+                return 0;
+            }
+            return (Hodiny - 1) * 20;
         }
     }
 }

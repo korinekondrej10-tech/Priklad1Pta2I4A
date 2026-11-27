@@ -8,18 +8,16 @@ namespace Priklad1.Třídy
     {
         public string Nazev { get; set; }
         public int Hodiny { get; set; }
-        public decimal Cena { get; set;}
 
-        public Vozidlo(string nazev, int hodiny, decimal cena)
+        public Vozidlo(string nazev, int hodiny)
         {
             Nazev = nazev;
             Hodiny = hodiny;
-            Cena = cena;
         }
 
         public virtual decimal VypocetTrzby()
         {
-            return Hodiny * Cena;
+            return 0;
         }
 
         public override string ToString()

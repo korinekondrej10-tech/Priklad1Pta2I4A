@@ -6,9 +6,14 @@ namespace Priklad1.Třídy
 {
     public class OsobniAutomobil: Vozidlo
     {
-        public OsobniAutomobil(int hodiny) : base("Osobní auto", hodiny, 30)
+        public OsobniAutomobil(int hodiny) : base("Osobní auto", hodiny)
         {
 
+        }
+
+        public override decimal VypocetTrzby()
+        {
+            return Hodiny * 30;
         }
     }
 }
